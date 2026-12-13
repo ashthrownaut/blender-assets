@@ -1,4 +1,4 @@
-Blender asset library repository for **Compositor nodes as scene effects and strip modifiers**.
+Blender asset library repository for **Compositor nodes as modifiers**.
 
 It provides a set of convenience node groups which can be simply dropped in as scene effects (for Scene type compositor) or strip modifiers (for Sequencer type compositor).
 Each node group in the library exposes a single compositor nodes that can be easily used as an image filter or image generator, where the majority of important inputs are available via sockets.
