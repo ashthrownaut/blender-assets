@@ -1,0 +1,14 @@
+{
+  "api_versions": {
+    "v1": {
+      "url": "_v1/asset-index.json",
+      "hash": "SHA256:da96970579cf9d69ef29224e129fb0c2b8ced2829ad279bb1ad574219e2c8cde"
+    }
+  },
+  "name": "Compositor nodes as modifiers",
+  "contact": {
+    "name": "AshThrowNaut",
+    "url": "https://ashthrownaut.github.io/blender-assets/",
+    "email": "ashthrownaut@gmail.com"
+  }
+}

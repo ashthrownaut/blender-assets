@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 1729159,
+  "asset_count": 56,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:4cd5b4c637347a1d7725229b06d46697055368b96132ca5705c8b853dec59bed"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "Color",
+      "uuids": [
+        "5a76e008-5161-47af-aedd-6695f990fba2"
+      ],
+      "simple_name": "Color"
+    },
+    {
+      "path": "Color/Adjust",
+      "uuids": [
+        "45046e48-f4c2-417b-a5a8-90e1da8f0b59"
+      ],
+      "simple_name": "Color-Adjust"
+    },
+    {
+      "path": "Creative",
+      "uuids": [
+        "cc89a011-698d-43ba-a713-ce8cea81c332"
+      ],
+      "simple_name": "Creative"
+    },
+    {
+      "path": "Filter",
+      "uuids": [
+        "80dc5bae-68ba-4101-bf38-2828ed98c494"
+      ],
+      "simple_name": "Filter"
+    },
+    {
+      "path": "Filter/Blur",
+      "uuids": [
+        "a8a0fe53-a83f-44c9-b263-4c552e1f698e"
+      ],
+      "simple_name": "Filter-Blur"
+    },
+    {
+      "path": "Texture",
+      "uuids": [
+        "f1044cd2-293a-4bbf-9f5b-536adc2d2a0f"
+      ],
+      "simple_name": "Texture"
+    },
+    {
+      "path": "Transform",
+      "uuids": [
+        "37406285-7a9d-4796-a7ab-0b042177659e"
+      ],
+      "simple_name": "Transform"
+    }
+  ]
+}

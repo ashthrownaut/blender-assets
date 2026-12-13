@@ -1,0 +1,16 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+5a76e008-5161-47af-aedd-6695f990fba2:Color:Color
+45046e48-f4c2-417b-a5a8-90e1da8f0b59:Color/Adjust:Color-Adjust
+cc89a011-698d-43ba-a713-ce8cea81c332:Creative:Creative
+80dc5bae-68ba-4101-bf38-2828ed98c494:Filter:Filter
+a8a0fe53-a83f-44c9-b263-4c552e1f698e:Filter/Blur:Filter-Blur
+f1044cd2-293a-4bbf-9f5b-536adc2d2a0f:Texture:Texture
+37406285-7a9d-4796-a7ab-0b042177659e:Transform:Transform
+

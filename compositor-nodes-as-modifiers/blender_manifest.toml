@@ -1,0 +1,28 @@
+schema_version = "1.0.0"
+
+# Example of manifest file for a Blender extension
+# Change the values according to your extension
+id = "atn_compositor_nodes_as_modifiers"
+version = "1.0.0"
+name = "Compositor nodes as modifiers"
+tagline = "Easily apply image filters without dealing with node trees"
+maintainer = "AshThrowNaut"
+type = "asset-library"
+
+website = "https://extensions.blender.org/add-ons/atn-compositor-nodes-as-modifiers"
+support = "https://github.com/ashthrownaut/blender-assets/issues"
+
+# Reference: https://docs.blender.org/manual/en/latest/advanced/extensions/tags.html
+tags = ["Compositor", "Geometry Nodes"]
+
+blender_version_min = "5.3.0"
+
+license = [
+  "SPDX:CC0-1.0"
+]
+copyright = [
+  "2026 AshThrowNaut",
+]
+
+[asset_library]
+remote_url = "http://ashthrownaut.github.io/blender-assets/compositor-nodes-as-modifiers/"
