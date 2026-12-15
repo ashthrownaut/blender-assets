@@ -36,3 +36,8 @@ parameters using keyframes or drivers.
 (3) For the scene compositor, stack creative effect nodes such as `Kuwahara modifier` and `Posterize modifier` using compositor scene effects tab.
 
 ![Illustration of posterize and kuwahara effect combined](screenshot-4.png) 
+
+
+Video illustrating how to apply strip modifiers with keyframes to animate the effect:
+
+https://github.com/user-attachments/assets/a96f1811-ee23-4616-8aa7-8d04dbe6e1e7
