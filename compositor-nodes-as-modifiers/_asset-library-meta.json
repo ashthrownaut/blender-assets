@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:da96970579cf9d69ef29224e129fb0c2b8ced2829ad279bb1ad574219e2c8cde"
+      "hash": "SHA256:64dec49bf98ffcc8935975bf06dfc37e959824a0aff6a89e8288dd034d2cde26"
     }
   },
   "name": "Compositor nodes as modifiers",
