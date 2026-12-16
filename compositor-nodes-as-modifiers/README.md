@@ -7,6 +7,11 @@ be easily used as an image filter or image generator. Only those compositor
 nodes are exposed where the majority of important inputs are available via
 sockets.
 
+Available for Blender version 5.3.0 and above. Use this asset library via remote
+URL:
+`https://ashthrownaut.github.io/blender-assets/compositor-nodes-as-modifiers/`.
+Planned to be uploaded as an asset library on Blender extensions online.
+
 The library covers nodes in these categories:
 * Color
 * Color > Adjust
